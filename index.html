@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="vidivewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="menuCanvas"></canvas>
+    <div id="startMenu">
+        <h1>Water Bubble Game</h1>
+        <p>Explore the seabed and pop the bubbles!!</p>
+        <div>
+            <button class="modeButton" onclick="startGame('peaceful')">Peaceful Pop</button>
+            <button class="modeButton" onclick="startGame('colorHunt')">Color Hunt</button>
+            <button class="modeButton" onclick="startGame('abcHunt')">ABC Hunt</button>
+        </div>
+    </div>
+    <canvas id="gameCanvas" style="display: none;"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>
